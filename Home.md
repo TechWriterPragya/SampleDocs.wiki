@@ -12,3 +12,7 @@ for different audiences.
 
 ## Table of Contents
 
+[Project Charter](https://github.com/TechWriterPragya/SampleDocs/wiki/Project-Charter)
+
+
+
