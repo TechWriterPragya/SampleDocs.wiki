@@ -18,3 +18,5 @@ If the data you want to extract out is not at all the top-level of the JSON obje
 
 ## Result
 
+![Result](https://github.com/TechWriterPragya/SampleDocs/blob/main/Screenshot%20(3).png)
+
