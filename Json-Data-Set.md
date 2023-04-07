@@ -6,5 +6,5 @@ Represents Nested JSON object.
 
 ## Sample JSON
 
-https://github.com/TechWriterPragya/SampleDocs/blob/main/Screenshot%20(4).png
+![Nested JSON object](https://github.com/TechWriterPragya/SampleDocs/blob/main/Screenshot%20(4).png)
 
