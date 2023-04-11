@@ -1,1 +1,1 @@
-htrh
+![OOPS Concept](https://github.com/TechWriterPragya/SampleDocs/blob/main/4%20major%20principles%20of%20object%20oriented%20programming.png)
