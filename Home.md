@@ -12,9 +12,11 @@ for different audiences.
 
 ## Table of Contents
 
-[Project Charter](https://github.com/TechWriterPragya/SampleDocs/wiki/Project-Charter)
+1.[Project Charter](https://github.com/TechWriterPragya/SampleDocs/wiki/Project-Charter)
 
-[JSON Data Set ](https://github.com/TechWriterPragya/SampleDocs/wiki/Json-Data-Set)
+2.[JSON Data Set ](https://github.com/TechWriterPragya/SampleDocs/wiki/Json-Data-Set)
+
+3.[Infographic :SDLC Life Cycle](https://github.com/TechWriterPragya/SampleDocs/wiki/Infographic-:-SDLC-Life-Cycle)
 
 
 
