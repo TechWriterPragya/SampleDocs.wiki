@@ -18,7 +18,7 @@ for different audiences.
 
 3. [Infographic :SDLC Life Cycle](https://github.com/TechWriterPragya/SampleDocs/wiki/Infographic-:-SDLC-Life-Cycle)
 
-4.[Infographic :4 Major Principles of Object Oriented Programming](https://github.com/TechWriterPragya/SampleDocs/wiki/Infofraphic:-4-major-principles-of-object-oriented-programming-(Formal))
+4. [Infographic :4 Major Principles of Object Oriented Programming](https://github.com/TechWriterPragya/SampleDocs/wiki/Infofraphic:-4-major-principles- of-object-oriented-programming-(Formal))
 
 
 
