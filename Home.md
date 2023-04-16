@@ -34,7 +34,7 @@ for different audiences.
 
 11. [Video Script: Product Procedure Training](https://github.com/TechWriterPragya/SampleDocs/wiki/Video-Script:-Product-Procedure-Training)
 
-12. [Voice Chat on Discord: A Quick Start Guide](
+12. [Voice Chat on Discord: A Quick Start Guide](https://github.com/TechWriterPragya/SampleDocs/wiki/Voice-Chat-on-Discord:-A-Quick-Start-Guide)
 
 
 
