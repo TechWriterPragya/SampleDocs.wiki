@@ -24,6 +24,7 @@ for different audiences.
 
 6. [Following Style Guide Calculator App](https://github.com/TechWriterPragya/SampleDocs/wiki/Following-Style-Guide-Calculator-App)
 
+7. [General Copywriting: Social Media Flyers ,Blog Posts,FAQ](https://github.com/TechWriterPragya/SampleDocs/wiki/General-Copywriting:-Social-Media-Flyers,-Blog-Posts,-FAQ,-etc.)
 
 
 
