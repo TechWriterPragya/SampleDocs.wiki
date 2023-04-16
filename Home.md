@@ -32,7 +32,7 @@ for different audiences.
 
 10. [UX Writing: Site Microcopy Examples](https://github.com/TechWriterPragya/SampleDocs/wiki/UX-Writing:-Site-Microcopy-Examples)
 
-11. [](https://github.com/TechWriterPragya/SampleDocs/wiki/Video-Script:-Product-Procedure-Training)
+11. [Video Script: Product Procedure Training](https://github.com/TechWriterPragya/SampleDocs/wiki/Video-Script:-Product-Procedure-Training)
 
 
 
