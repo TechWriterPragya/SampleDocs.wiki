@@ -22,6 +22,8 @@ for different audiences.
 
 5. [Flowchart :ATM Withdrawal](https://github.com/TechWriterPragya/SampleDocs/wiki/Flowchart-:-ATM-Withdrawal-Activity-Diagram)
 
+6. [Following Style Guide Calculator App](https://github.com/TechWriterPragya/SampleDocs/wiki/Following-Style-Guide-Calculator-App)
+
 
 
 
