@@ -16,7 +16,7 @@ for different audiences.
 
 2. [JSON Data Set ](https://github.com/TechWriterPragya/SampleDocs/wiki/Json-Data-Set)
 
-3. [Infographic :SDLC Life Cycle](https://github.com/TechWriterPragya/SampleDocs/wiki/Infographic-:-SDLC-Life-Cycle)
+3. [Infographic :SDLC Life Cycle](https://github.com/TechWriterPragya/SampleDocs/wiki/Infographic-:-SDLC-Life-Cycle-(informal-friendly))
 
 4. [Infographic :Object Oriented Programming](https://github.com/TechWriterPragya/SampleDocs/wiki/Infographic:-principles-of-object-oriented-programming)
 
