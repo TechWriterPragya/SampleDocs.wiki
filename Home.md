@@ -28,6 +28,8 @@ for different audiences.
 
 8. [Information Architecture Diagram-Site Map](https://github.com/TechWriterPragya/SampleDocs/wiki/Information-Architecture-Diagram:-Site-Map)
 
+9. [Troubleshooting DOC example](https://github.com/TechWriterPragya/SampleDocs/wiki/Troubleshooting-DOC-example)
+
 
 
 
