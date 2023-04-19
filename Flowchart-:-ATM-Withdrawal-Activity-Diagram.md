@@ -1,1 +1,1 @@
-![ATM Activity Diagram](https://github.com/TechWriterPragya/SampleDocs/blob/main/Flowchart.png)
+![ATM Activity Diagram](https://github.com/TechWriterPragya/SampleDocs/blob/main/ATM%20WITHDRAWAL%20ACTIVITY%20DIAGRAM.png)
