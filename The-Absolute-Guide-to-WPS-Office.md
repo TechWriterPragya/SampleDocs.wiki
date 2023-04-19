@@ -8,7 +8,7 @@ WPS Office is a free office programming instrument, created by Kingsoft Company 
 It incorporates word handling, accounting sheet, essayist, and show programming. It is like Microsoft Office and is viable with the greater part of its record designs. It is accessible in various dialects and can be utilized for both individual and business purposes.
 
 
-
+![WPS OFFICE](https://github.com/TechWriterPragya/SampleDocs/blob/main/WPS%20OFFICE%20INTRO.png)
 
 
 It also incorporates a PDF maker, and highlights for collaboration  and distributed storage reconciliation. It is a perfect alternative  in contrast to Microsoft Office for the people who are searching for a free, highlight rich office suite.
