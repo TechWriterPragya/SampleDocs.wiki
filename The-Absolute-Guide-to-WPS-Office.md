@@ -25,7 +25,7 @@ These keys are known to be the foundation of the WPS office . Lets elaborate one
 WPS Writer is a word handling program that is incorporated as a component of the WPS Office suite. It is intended to give clients a comparative encounter to Microsoft Word, and is viable with numerous well known record organizations, for example, .doc and .docx.
 WPS Writer incorporates a large number of similar elements as Microsoft Word, for example, the capacity to make and alter reports, design text, embed pictures and tables, and use layouts.
 
-![WPS Writer](https://github.com/TechWriterPragya/SampleDocs/blob/main/WPS%20%20writer.png)
+![WPS Writer](https://github.com/TechWriterPragya/SampleDocs/blob/main/WPS%20%20writer%20(2).png)
 
 It also incorporates devices for coordinated effort, for example, the capacity to follow changes and add remarks. It's a decent option in contrast to Microsoft word and a free one with comparative highlights, however with less choices and less cleaned than MS word.
 
@@ -33,12 +33,29 @@ It also incorporates devices for coordinated effort, for example, the capacity t
 
 WPS spreadsheet is a software that is incorporated as a feature of the WPS Office suite. It is like Microsoft Succeed and is intended for making, developing, and analyzing information in an even structure. It additionally includes a few highlights, for example, cell organizing, outline creation.
 It also deal with huge informational indexes, with help of millions of lines and north of 16,000 sections. It additionally upholds different formats, for example, .xls and .xlsx, making it simple to share and trade documents with others. 
-The  spreadsheet has a few advantages which include:
-Cost: WPS Office is allowed to download and use, while other office suites, for example, Microsoft Office require a membership or buy.
-Similarity: WPS Office is viable with numerous well known record designs, including .doc, .xls, and .ppt, making it simple to share and trade records with others.
-PDF devices: WPS Office incorporates an inherent PDF peruser and maker, making it simple to see and make PDF records.
-Language support: WPS Office upholds in excess of 60 dialects, making it open to clients all over the planet.
-Adjustable point of interaction: WPS Office permits clients to tweak the point of interaction and alternate routes to suit their requirements and inclinations.
+
+
+The  spreadsheet feature has a few advantages which include:
+
+Cost:
+
+ WPS Office is allowed to download and use, while other office suites, for example, Microsoft Office require a membership or buy.
+
+Similarity:
+
+ WPS Office is viable with numerous well known record designs, including .doc, .xls, and .ppt, making it simple to share and trade records with others.
+
+PDF devices:
+
+ WPS Office incorporates an inherent PDF peruser and maker, making it simple to see and make PDF records.
+
+Language support: 
+
+ WPS Office upholds in excess of 60 dialects, making it open to clients all over the planet.
+
+Adjustable point of interaction: 
+
+ WPS Office permits clients to tweak the point of interaction and alternate routes to suit their requirements and inclinations.
 
 ## WPS Presentation
 
