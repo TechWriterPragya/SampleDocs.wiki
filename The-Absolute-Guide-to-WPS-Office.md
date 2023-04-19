@@ -37,23 +37,23 @@ It also deal with huge informational indexes, with help of millions of lines and
 
 The  spreadsheet feature has a few advantages which include:
 
-Cost:
+1.Cost:
 
  WPS Office is allowed to download and use, while other office suites, for example, Microsoft Office require a membership or buy.
 
-Similarity:
+2.Similarity:
 
  WPS Office is viable with numerous well known record designs, including .doc, .xls, and .ppt, making it simple to share and trade records with others.
 
-PDF devices:
+3.PDF devices:
 
  WPS Office incorporates an inherent PDF peruser and maker, making it simple to see and make PDF records.
 
-Language support: 
+4.Language support: 
 
  WPS Office upholds in excess of 60 dialects, making it open to clients all over the planet.
 
-Adjustable point of interaction: 
+5.Adjustable point of interaction: 
 
  WPS Office permits clients to tweak the point of interaction and alternate routes to suit their requirements and inclinations.
 
