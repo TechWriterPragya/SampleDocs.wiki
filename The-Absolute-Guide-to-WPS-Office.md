@@ -33,6 +33,8 @@ It also incorporates devices for coordinated effort, for example, the capacity t
 
 WPS spreadsheet is a software that is incorporated as a feature of the WPS Office suite. It is like Microsoft Succeed and is intended for making, developing, and analyzing information in an even structure. It additionally includes a few highlights, for example, cell organizing, outline creation.
 It also deal with huge informational indexes, with help of millions of lines and north of 16,000 sections. It additionally upholds different formats, for example, .xls and .xlsx, making it simple to share and trade documents with others. 
+![spreadsheet1](https://github.com/TechWriterPragya/SampleDocs/blob/main/WPS%20Spredsheet%201.png)
+
 
 
 The  spreadsheet feature has a few advantages which include:
