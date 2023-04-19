@@ -25,6 +25,8 @@ These keys are known to be the foundation of the WPS office . Lets elaborate one
 WPS Writer is a word handling program that is incorporated as a component of the WPS Office suite. It is intended to give clients a comparative encounter to Microsoft Word, and is viable with numerous well known record organizations, for example, .doc and .docx.
 WPS Writer incorporates a large number of similar elements as Microsoft Word, for example, the capacity to make and alter reports, design text, embed pictures and tables, and use layouts.
 
+![WPS Writer](https://github.com/TechWriterPragya/SampleDocs/blob/main/WPS%20%20writer.png)
+
 It also incorporates devices for coordinated effort, for example, the capacity to follow changes and add remarks. It's a decent option in contrast to Microsoft word and a free one with comparative highlights, however with less choices and less cleaned than MS word.
 
 ## WPS Spreadsheet
