@@ -69,6 +69,8 @@ Many of the features found in Microsoft PowerPoint are also present iSuch as mo
 
 Additionally, users can add and edit notes, and they can choose from a number of pre-built layouts. Users can quickly and simply create presentations with a professional appearance with WPS Presentation.
 
+![presentation](https://github.com/TechWriterPragya/SampleDocs/blob/main/Presentation.png)
+
 ## WPS PDF:
 
 Users of the WPS Office suite can create, edit, and convert PDF files with the WPS PDF capability. It allows users to quickly convert documents and presentations to the PDF format and is integrated into the WPS Writer, WPS Spreadsheets, and WPS Presentation applications.
