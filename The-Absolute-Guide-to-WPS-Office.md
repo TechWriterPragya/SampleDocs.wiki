@@ -71,7 +71,7 @@ Additionally, users can add and edit notes, and they can choose from a number of
 
 ![presentation](https://github.com/TechWriterPragya/SampleDocs/blob/main/Presentation.png)
 
-## WPS PDF:
+## WPS PDF
 
 Users of the WPS Office suite can create, edit, and convert PDF files with the WPS PDF capability. It allows users to quickly convert documents and presentations to the PDF format and is integrated into the WPS Writer, WPS Spreadsheets, and WPS Presentation applications.
 Users can view and annotate PDF files using the included built-in PDF reader. It can also convert PDF files to other formats, like DOC, XLS, PPT, and others.
