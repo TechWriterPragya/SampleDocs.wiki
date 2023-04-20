@@ -75,6 +75,8 @@ Additionally, users can add and edit notes, and they can choose from a number of
 
 Users of the WPS Office suite can create, edit, and convert PDF files with the WPS PDF capability. It allows users to quickly convert documents and presentations to the PDF format and is integrated into the WPS Writer, WPS Spreadsheets, and WPS Presentation applications.
 Users can view and annotate PDF files using the included built-in PDF reader. It can also convert PDF files to other formats, like DOC, XLS, PPT, and others.
+![wps pdf](https://github.com/TechWriterPragya/SampleDocs/blob/main/Screenshot%20(13).png)
+
 The PDF files can be made more safe and protected by WPS PDF by adding a digital signature, password protection, and other security features. Users may quickly create, edit, and convert PDF files using WPS PDF.
 Download the WPS Office to align your project with professional touch.
 WPS Office provides a number of functions for word processing, spreadsheets, and presentations. It has several platforms and is comparable to Microsoft Office. It is renowned for its short installation size and compatibility with Microsoft Office file formats.
