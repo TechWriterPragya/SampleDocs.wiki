@@ -24,9 +24,7 @@ for different audiences.
 
 6. [Following Style Guide Calculator App](https://github.com/TechWriterPragya/SampleDocs/wiki/Following-Style-Guide-Calculator-App)
 
-7. [General Copywriting: Social Media Flyers ,Blog Posts,FAQ](https://github.com/TechWriterPragya/SampleDocs/wiki/General-Copywriting:-Social-Media-Flyers,-Blog-Posts,-FAQ,-etc.)
-
-8. [Information Architecture Diagram-Site Map](https://github.com/TechWriterPragya/SampleDocs/wiki/Information-Architecture-Diagram:-Site-Map)
+7. [General Copywriting: Social Media Flyers ,Blog Posts](https://github.com/TechWriterPragya/SampleDocs/wiki/General-Copywriting:-Social-Media-Flyers,-Blog-Posts,-FAQ,-etc.)
 
 9. [Troubleshooting DOC example](https://github.com/TechWriterPragya/SampleDocs/wiki/Troubleshooting-DOC-example)
 
