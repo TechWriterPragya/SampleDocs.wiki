@@ -1,4 +1,4 @@
-# Blogs:
+# Blog:
 
 ## Why “WHY” is the problem and how “HOW” is the solution?
 
