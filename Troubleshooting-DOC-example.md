@@ -1,1 +1,32 @@
-rhgrh
+> **Disclaimer:**
+> This is example troubleshooting content for Pradnya Kamble's technical writing portfolio. Pradnya Kamble is not affiliated with Discord in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of March 23, 2023.
+
+
+# Fix your Mic Audio
+
+If your boss or colleague are complaining your mic is too loud or you're too quiet, try to fix it with the steps below.
+
+These following steps are helpful for:
+
+A low volume mic
+A high volume mic
+A no audio mic
+Testing your mic audio quality
+
+> **Important:** These all settings are accessible through the Discord desktop application only.
+
+# Step 1: Check External Microphone Issues
+
+Sometimes Some issues are caused by the mic itself.
+
+1.Make sure your mic's USB or 3.5mm input jack is securely inserted into your computer.
+2.Connect your mic to a different port.
+3.Check that your computer has the latest drivers and software downloaded to support your mic.
+
+# Step 2: Adjust Your Discord Volume Settings
+
+Sometimes your mic volume sounds fine outside of Discord. If this is the case, adjust your Discord audio settings.
+
+1.Navigate to User Settings.
+>**Diagram 1: User Settings**
+
