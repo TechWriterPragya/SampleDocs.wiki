@@ -33,7 +33,14 @@ Sometimes your mic volume sounds fine outside of Discord. If this is the case, a
 ![User Settings](https://github.com/TechWriterPragya/SampleDocs/blob/main/navigate%20to%20user%20settings1.png)
 
 2.Select Voice And Video under App Settings.
->>**Diagram 2: Voice and Video setting**
+>**Diagram 2: Voice and Video setting**
+
+![Voice&Video](https://github.com/TechWriterPragya/SampleDocs/blob/main/voice%20and%20video2.png)
+
+3.Click to Let's Check and start speaking. Press Stop Testing to end your mic test.
+>**Diagram 3. Mic test in progress**
+
+
 
 
 
