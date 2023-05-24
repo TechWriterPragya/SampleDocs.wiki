@@ -40,7 +40,12 @@ Sometimes your mic volume sounds fine outside of Discord. If this is the case, a
 3.Click to Let's Check and start speaking. Press Stop Testing to end your mic test.
 >**Diagram 3. Mic test in progress**
 
+![MicTest](https://github.com/TechWriterPragya/SampleDocs/blob/main/mic%20test1.gif)
 
 
+After then you speak, your voice will be played back to you through your selected output device.
+
+Here Adjust your Input Volume (mic volume) and Output Volume (speaker volume) as necessary.
+>**Diagram 4: Input/Output volume bars.**
 
 
