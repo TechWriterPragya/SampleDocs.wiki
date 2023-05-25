@@ -45,7 +45,17 @@ Sometimes your mic volume sounds fine outside of Discord. If this is the case, a
 
 After then you speak, your voice will be played back to you through your selected output device.
 
-Here Adjust your Input Volume (mic volume) and Output Volume (speaker volume) as necessary.
+4.Here Adjust your Input Volume (mic volume) and Output Volume (speaker volume) as necessary.
 >**Diagram 4: Input/Output volume bars.**
 
+# Step 3: Reset Your Discord Audio Settings
+Having multiple audio inputs, or a low-sensitivity mic can cause problems.
 
+1.Ensure the correct Input Device is selected under Voice Settings.
+>**Diagram 5. Input Device Setting.**
+
+2.Try using Push to Talk instead of Voice Activity (and vice versa).
+>**Diagram 6. Push to Talk Setting.**
+
+3.Reset your Voice Settings.
+>**Diagram 7. Reset Voice Settings.**
