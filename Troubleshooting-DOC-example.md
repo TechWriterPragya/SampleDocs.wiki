@@ -64,4 +64,4 @@ Having multiple audio inputs, or a low-sensitivity mic can cause problems.
 3.Reset your Voice Settings.
 >**Diagram 7. Reset Voice Settings.**
 
-https://github.com/TechWriterPragya/SampleDocs/blob/main/ResetVoiceSetting.jpg
+![ResetVoiceSetting](https://github.com/TechWriterPragya/SampleDocs/blob/main/ResetVoiceSetting.jpg)
