@@ -59,5 +59,7 @@ Having multiple audio inputs, or a low-sensitivity mic can cause problems.
 2.Try using Push to Talk instead of Voice Activity (and vice versa).
 >**Diagram 6. Push to Talk Setting.**
 
+![PushToTalk](https://github.com/TechWriterPragya/SampleDocs/blob/main/enable%20push%20to%20talk1.png)
+
 3.Reset your Voice Settings.
 >**Diagram 7. Reset Voice Settings.**
