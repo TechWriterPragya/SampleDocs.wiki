@@ -12,7 +12,7 @@ for different audiences.
 
 ## Table of Contents
 
-1.[The Absolute Guide to WPS Office]()
+1. [The Absolute Guide to WPS Office](https://github.com/TechWriterPragya/SampleDocs/wiki/The-Absolute-Guide-to-WPS-Office)
 
 2. [JSON Data Set ](https://github.com/TechWriterPragya/SampleDocs/wiki/Json-Data-Set)
 
