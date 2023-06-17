@@ -14,6 +14,8 @@ for different audiences.
 
 1. [The Absolute Guide to WPS Office](https://github.com/TechWriterPragya/SampleDocs/wiki/The-Absolute-Guide-to-WPS-Office)
 
+9. [Troubleshooting DOC example](https://github.com/TechWriterPragya/SampleDocs/wiki/Troubleshooting-DOC-example)
+
 2. [JSON Data Set ](https://github.com/TechWriterPragya/SampleDocs/wiki/Json-Data-Set)
 
 3. [Infographic :SDLC Life Cycle](https://github.com/TechWriterPragya/SampleDocs/wiki/Infographic-:-SDLC-Life-Cycle-(informal-friendly))
@@ -27,7 +29,7 @@ for different audiences.
 
 7. [General Copywriting: Social Media Flyers ,Blog Posts](https://github.com/TechWriterPragya/SampleDocs/wiki/General-Copywriting:-Social-Media-Flyers,-Blog-Posts,-FAQ,-etc.)
 
-9. [Troubleshooting DOC example](https://github.com/TechWriterPragya/SampleDocs/wiki/Troubleshooting-DOC-example)
+
 
 
 
