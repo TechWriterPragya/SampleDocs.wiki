@@ -38,7 +38,7 @@ Kopia: Kopia provides comprehensive documentation, including installation instru
 
 # Data Movement:
 
-
+![Data Movement](https://github.com/TechWriterPragya/SampleDocs/blob/main/Restic(1%20file).png)
 
 Kopia is the winner in terms of performance when it comes to moving data from persistent volumes from Kubernetes cluster. 
 
