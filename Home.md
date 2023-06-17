@@ -28,7 +28,7 @@ for different audiences.
 
 8. [Blog: In the race of AI And Human](https://github.com/TechWriterPragya/SampleDocs/wiki/Blog:-In-the-race-of-AI-And-Human-Who-will-win%E2%80%A6%3F)
 
-9. [Restic Backup Vs Kopia Backup in Kubernetes]
+9. [Restic Backup Vs Kopia Backup in Kubernetes](https://github.com/TechWriterPragya/SampleDocs/wiki/Restic-Backup-Vs-Kopia-Backup-in-Kubernetes)
 
 10. [General Copywriting ](https://github.com/TechWriterPragya/SampleDocs/wiki/General-Copywriting:-Social-Media-Flyers,-Blog-Posts,-FAQ,-etc.)
 
