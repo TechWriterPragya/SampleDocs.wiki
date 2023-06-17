@@ -1,4 +1,4 @@
-![RestKopiaHeading](https://github.com/TechWriterPragya/SampleDocs/blob/main/RSTICKOPIAHEADING.png)
+> ![RestKopiaHeading](https://github.com/TechWriterPragya/SampleDocs/blob/main/RSTICKOPIAHEADING.png)
 
 
 Restic and Kopia are two open source backup tools that provide efficient and secure data backup and restore capabilities. Although they share similar goals, But there are some differences in>  their functionality and design.
