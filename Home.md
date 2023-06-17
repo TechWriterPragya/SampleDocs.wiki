@@ -14,20 +14,21 @@ for different audiences.
 
 1. [The Absolute Guide to WPS Office](https://github.com/TechWriterPragya/SampleDocs/wiki/The-Absolute-Guide-to-WPS-Office)
 
-9. [Troubleshooting DOC example](https://github.com/TechWriterPragya/SampleDocs/wiki/Troubleshooting-DOC-example)
+2. [Troubleshooting DOC example](https://github.com/TechWriterPragya/SampleDocs/wiki/Troubleshooting-DOC-example)
 
-2. [JSON Data Set ](https://github.com/TechWriterPragya/SampleDocs/wiki/Json-Data-Set)
+3. [JSON Data Set ](https://github.com/TechWriterPragya/SampleDocs/wiki/Json-Data-Set)
 
-3. [Infographic :SDLC Life Cycle](https://github.com/TechWriterPragya/SampleDocs/wiki/Infographic-:-SDLC-Life-Cycle-(informal-friendly))
+4. [Infographic :SDLC Life Cycle](https://github.com/TechWriterPragya/SampleDocs/wiki/Infographic-:-SDLC-Life-Cycle-(informal-friendly))
 
-4. [Infographic :Object Oriented Programming](https://github.com/TechWriterPragya/SampleDocs/wiki/Infographic:-principles-of-object-oriented-programming)
+5. [Infographic :Object Oriented Programming](https://github.com/TechWriterPragya/SampleDocs/wiki/Infographic:-principles-of-object-oriented-programming)
 
-1. [Project Charter](https://github.com/TechWriterPragya/SampleDocs/wiki/Project-Charter)
+6. [Project Charter](https://github.com/TechWriterPragya/SampleDocs/wiki/Project-Charter)
 
-5. [Flowchart :ATM Withdrawal](https://github.com/TechWriterPragya/SampleDocs/wiki/Flowchart-:-ATM-Withdrawal-Activity-Diagram)
+7. [Flowchart :ATM Withdrawal](https://github.com/TechWriterPragya/SampleDocs/wiki/Flowchart-:-ATM-Withdrawal-Activity-Diagram)
 
-   [Blog: In the race of AI And Human Who will win…?]
-7. [General Copywriting: Social Media Flyers ,Blog Posts](https://github.com/TechWriterPragya/SampleDocs/wiki/General-Copywriting:-Social-Media-Flyers,-Blog-Posts,-FAQ,-etc.)
+8. [Blog: In the race of AI And Human](https://github.com/TechWriterPragya/SampleDocs/wiki/Blog:-In-the-race-of-AI-And-Human-Who-will-win%E2%80%A6%3F)
+
+9. [General Copywriting ](https://github.com/TechWriterPragya/SampleDocs/wiki/General-Copywriting:-Social-Media-Flyers,-Blog-Posts,-FAQ,-etc.)
 
 
 
