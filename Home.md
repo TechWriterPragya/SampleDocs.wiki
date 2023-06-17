@@ -26,7 +26,7 @@ for different audiences.
 
 5. [Flowchart :ATM Withdrawal](https://github.com/TechWriterPragya/SampleDocs/wiki/Flowchart-:-ATM-Withdrawal-Activity-Diagram)
 
-
+   [Blog: In the race of AI And Human Who will win…?]
 7. [General Copywriting: Social Media Flyers ,Blog Posts](https://github.com/TechWriterPragya/SampleDocs/wiki/General-Copywriting:-Social-Media-Flyers,-Blog-Posts,-FAQ,-etc.)
 
 
