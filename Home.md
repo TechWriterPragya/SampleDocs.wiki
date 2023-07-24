@@ -34,7 +34,7 @@ for different audiences.
 
 10. [General Copywriting ](https://github.com/TechWriterPragya/SampleDocs/wiki/General-Copywriting:-Social-Media-Flyers,-Blog-Posts,-FAQ,-etc.)
 
-11.[Blog:How COVID-19 Affected my professional life](https://github.com/TechWriterPragya/SampleDocs/wiki/How-COVID%E2%80%9019-Affected-My-Professional-Life...!)
+11. [Blog:How COVID-19 Affected my professional life](https://github.com/TechWriterPragya/SampleDocs/wiki/How-COVID%E2%80%9019-Affected-My-Professional-Life...!)
 
 
 
