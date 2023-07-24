@@ -13,6 +13,7 @@ for different audiences.
 
 ## Table of Contents
 
+
 1. [The Absolute Guide to WPS Office](https://github.com/TechWriterPragya/SampleDocs/wiki/The-Absolute-Guide-to-WPS-Office)
 
 2. [Troubleshooting DOC example](https://github.com/TechWriterPragya/SampleDocs/wiki/Troubleshooting-DOC-example)
@@ -32,6 +33,8 @@ for different audiences.
 9. [Restic Backup Vs Kopia Backup in Kubernetes](https://github.com/TechWriterPragya/SampleDocs/wiki/Restic-Backup-Vs-Kopia-Backup-in-Kubernetes)
 
 10. [General Copywriting ](https://github.com/TechWriterPragya/SampleDocs/wiki/General-Copywriting:-Social-Media-Flyers,-Blog-Posts,-FAQ,-etc.)
+
+11.[Blog:How COVID-19 Affected my professional life](https://github.com/TechWriterPragya/SampleDocs/wiki/How-COVID%E2%80%9019-Affected-My-Professional-Life...!)
 
 
 
