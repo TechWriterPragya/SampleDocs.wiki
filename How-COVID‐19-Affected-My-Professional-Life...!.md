@@ -2,3 +2,8 @@
 
       In my situation I recently got my first job as a software developer at a good company. As a professional, I recently came up with the idea of #WorkFromHome concept. I started working from home right after 20 days of joining the company. That time I was also serious about my career, as I was going to keep my foot in the real professional world for the very first time. I worked from home for 10 months for that company.
 
+![CORONA](https://github.com/TechWriterPragya/SampleDocs/blob/main/corona-4983590_1280.jpg)
+
+
+
+
