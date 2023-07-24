@@ -7,6 +7,7 @@ Here you will find samples of my work which includes ,
 * 1. Infographics
 * 2. Diagrams
 * 3. Technical writing blogs
+* 4. Other social media Blogs and flyers.
 
 for different audiences.
 
