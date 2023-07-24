@@ -4,6 +4,8 @@
 
 ![CORONA](https://github.com/TechWriterPragya/SampleDocs/blob/main/corona-4983590_1280.jpg)
 
+I used to work for 8 to 10 hours continuously. Because Of this I became hard-worker ,A great time-manager and more productive.
+
 
 
 
