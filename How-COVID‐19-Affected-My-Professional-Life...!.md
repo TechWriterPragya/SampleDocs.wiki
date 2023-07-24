@@ -4,9 +4,7 @@
 
 ![CORONA](https://github.com/TechWriterPragya/SampleDocs/blob/main/corona-4983590_1280.jpg)
       
-      I think I may have seen this crisis as an opportunity to learn more about software programming. Even I adopted a new normal lifestyle. Because of this, I became a hard worker, A great time manager, and more productive. I also learned lessons, including the importance of
-regularly taking knowledge of technological advancements, Staying up-to-date, exploring new communication tools, having work flexibility,
-and the importance of self-care. The most important thing I have learned during the pandemic is "self-taught". At that time, my company did not provide much more training because of some circumstances. So I learned each and every programming language, like C#, MVC, and Javascript by myself. I explored a lot of technical books too. I also managed to do work under certain pressure and deadlines. It improved my patience level, focus, and presence of mind.
+      I think I may have seen this crisis as an opportunity to learn more about software programming. Even I adopted a new normal lifestyle. Because of this, I became a hard worker, A great time manager, and more productive. I also learned lessons, including the importance of regularly taking knowledge of technological advancements, Staying up-to-date, exploring new communication tools, having work flexibility, and the importance of self-care. The most important thing I have learned during the pandemic is "self-taught". At that time, my company did not provide much more training because of some circumstances. So I learned each and every programming language, like C#, MVC, and Javascript by myself. I explored a lot of technical books too. I also managed to do work under certain pressure and deadlines. It improved my patience level, focus, and presence of mind.
 
       Because of work from home, I  gave more time to my family and my personal space. I managed to achieve work-life balance. So for me, COVID-19 was the learning phase of my life. It improves many aspects of my professional life.
 
