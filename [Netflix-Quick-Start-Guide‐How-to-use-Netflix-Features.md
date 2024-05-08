@@ -1,1 +1,0 @@
-![Netflix Quick Start Guide](https://github.com/TechWriterPragya/SampleDocs/blob/main/ATM%20WITHDRAWAL%20ACTIVITY%20DIAGRAM.png)
